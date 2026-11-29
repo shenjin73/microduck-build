@@ -1,0 +1,23 @@
+[Unit]
+Description=Microduck R3 to voice control bridge
+After=duck-echo.service
+BindsTo=duck-echo.service
+
+[Service]
+Type=simple
+User=radxa
+SupplementaryGroups=input robot
+ExecStart=/usr/bin/python3 /usr/local/lib/microduck/r3_voice_bridge.py
+Restart=always
+RestartSec=3
+TimeoutStopSec=5
+Nice=10
+MemoryMax=64M
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+RestrictAddressFamilies=AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

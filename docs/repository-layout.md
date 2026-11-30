@@ -19,11 +19,12 @@ Replica 以 submodule 管理，不再被父仓库忽略。其他 `reference/` �
 
 - 子仓库 `origin`：`git@github.com:shenjin73/microduck-replica.git`。
 - 子仓库 `upstream`：`https://github.com/fanhao375/microduck-replica.git`。
-- 接入分支：`feature/voice-enhancements`。
-- 接入提交：`46879332e71c5e94a981a323abb3d2812111e9ab`。
+- 当前分支：`master`（我们的 fork，已合入语音增强）。
+- 当前固定提交：`d958e81656cc165d07a45d8da229d36d6dd07ef4`。
 - 定向CI：https://github.com/shenjin73/microduck-replica/actions/runs/46369418212 。
 
-当前 fork 的 `master` 尚未合入增强，不要为了更新而随手将子仓库切回 `master`。
+增强已合入我们 fork 的 `master`，`feature/voice-enhancements` 迁移分支已清理。
+功能代码及CI配置与已通过定向测试的 `4687933` 相同，后续仅更新了管理文档。
 submodule 的 `branch` 配置是手动更新时的参考，不代表自动追踪；真正固定的版本是
 父仓库的 gitlink 提交。定向CI通过也不等于云端/真机验收通过。
 

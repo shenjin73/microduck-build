@@ -9,8 +9,9 @@ AGENTS.md
 # 本机敏感信息（密码、token、私钥等）——只存在于本机，绝不入库
 local/
 
-# 三个上游参考 checkout（本地副本，不纳入版本管理）
-reference/
+# 其他参考 checkout 保持本地副本；增强版 Replica 由 submodule 固定版本
+reference/*
+!reference/microduck-replica/
 
 # 大体积下载物（系统镜像 .img.xz 等，GitHub 也拒绝 >100MB 单文件）
 downloads/

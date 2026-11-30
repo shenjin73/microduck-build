@@ -1,0 +1,4 @@
+[submodule "microduck-replica"]
+	path = reference/microduck-replica
+	url = git@github.com:shenjin73/microduck-replica.git
+	branch = feature/voice-enhancements

@@ -73,4 +73,5 @@ git submodule update --init --recursive
   正常移除；旧分支/提交仍保留，不是删除历史。
 - 原上游参考副本整体备份到 `local/backups/replica-layout-*/reference-original`，包括
   原 `.git`、未跟踪及被忽略内容。备份不是开发目录，`local/` 不上传GitHub。
-- 额外上游调查仍在 fork 的 `maintenance/studio-ci-investigation` 分支，本轮增强不混入它。
+- 无用的迁移及维护分支已清理，Replica fork 只保留 `master`。未合并的调查历史仅存于
+  本机 `local/backups/studio-ci-investigation-*.bundle`，不作为开发版本，也不上传GitHub。

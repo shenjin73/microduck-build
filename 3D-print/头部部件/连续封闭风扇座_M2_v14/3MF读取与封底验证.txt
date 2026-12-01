@@ -1,0 +1,147 @@
+BambuStudio 02.09.01.70 --info; isolated datadir; no slicing or hardware operations.
+
+[连续风扇座_M2_v14_先试装四件.3mf]
+size_x = 39.000000
+size_y = 39.000000
+size_z = 15.000000
+min_x = -19.500000
+min_y = -19.500000
+min_z = -7.500000
+max_x = 19.500000
+max_y = 19.500000
+max_z = 7.500000
+number_of_facets = 51602
+manifold = yes
+number_of_parts =  1
+volume = 9088.714844
+[连续风扇座_M2_v14_先试装四件.3mf]
+size_x = 38.000000
+size_y = 34.000000
+size_z = 3.500000
+min_x = -19.000000
+min_y = -17.000000
+min_z = -1.750000
+max_x = 19.000000
+max_y = 17.000000
+max_z = 1.750000
+number_of_facets = 2868
+manifold = yes
+number_of_parts =  1
+volume = 1988.888550
+[连续风扇座_M2_v14_先试装四件.3mf]
+size_x = 10.818272
+size_y = 8.818272
+size_z = 6.740002
+min_x = -5.409136
+min_y = -4.409136
+min_z = -3.370001
+max_x = 5.409136
+max_y = 4.409136
+max_z = 3.370001
+number_of_facets = 1826
+manifold = yes
+number_of_parts =  1
+volume = 76.017014
+[连续风扇座_M2_v14_先试装四件.3mf]
+size_x = 10.818272
+size_y = 8.818272
+size_z = 6.740002
+min_x = -5.409136
+min_y = -4.409136
+min_z = -3.370001
+max_x = 5.409136
+max_y = 4.409136
+max_z = 3.370001
+number_of_facets = 1844
+manifold = yes
+number_of_parts =  1
+volume = 76.016998
+
+[v14装配查看_含硬件占位_不要打印.3mf]
+size_x = 91.763031
+size_y = 134.690002
+size_z = 66.636257
+min_x = -45.881477
+min_y = -78.190002
+min_z = -12.636257
+max_x = 45.881554
+max_y = 56.500000
+max_z = 54.000000
+number_of_facets = 232938
+manifold = yes
+number_of_parts =  9
+volume = 125172.992188
+
+[头部连续风扇座_M2_v14_打印五件.3mf]
+size_x = 91.763031
+size_y = 128.748276
+size_z = 20.136257
+min_x = -45.881516
+min_y = -64.374138
+min_z = -10.068129
+max_x = 45.881516
+max_y = 64.374138
+max_z = 10.068129
+number_of_facets = 23974
+manifold = yes
+number_of_parts =  1
+volume = 26638.117188
+[头部连续风扇座_M2_v14_打印五件.3mf]
+size_x = 91.759499
+size_y = 134.690002
+size_z = 52.001354
+min_x = -45.879749
+min_y = -67.345001
+min_z = -26.000677
+max_x = 45.879749
+max_y = 67.345001
+max_z = 26.000677
+number_of_facets = 101654
+manifold = yes
+number_of_parts =  1
+volume = 41119.863281
+[头部连续风扇座_M2_v14_打印五件.3mf]
+size_x = 38.000000
+size_y = 34.000000
+size_z = 3.500000
+min_x = -19.000000
+min_y = -17.000000
+min_z = -1.750000
+max_x = 19.000000
+max_y = 17.000000
+max_z = 1.750000
+number_of_facets = 2868
+manifold = yes
+number_of_parts =  1
+volume = 1988.888550
+[头部连续风扇座_M2_v14_打印五件.3mf]
+size_x = 10.818272
+size_y = 8.818272
+size_z = 6.740002
+min_x = -5.409136
+min_y = -4.409136
+min_z = -3.370001
+max_x = 5.409136
+max_y = 4.409136
+max_z = 3.370001
+number_of_facets = 1826
+manifold = yes
+number_of_parts =  1
+volume = 76.017014
+[头部连续风扇座_M2_v14_打印五件.3mf]
+size_x = 10.818272
+size_y = 8.818272
+size_z = 6.740002
+min_x = -5.409136
+min_y = -4.409136
+min_z = -3.370001
+max_x = 5.409136
+max_y = 4.409136
+max_z = 3.370001
+number_of_facets = 1844
+manifold = yes
+number_of_parts =  1
+volume = 76.016998
+
+Exported STL: central floor closed; nominal air path and downward outlet unobstructed.
+Upper-intake blower only. No actual printing, airtightness, flow or temperature validation.

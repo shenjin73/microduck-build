@@ -1,0 +1,238 @@
+{
+  "status": "FIT-CHECK PROTOTYPE; not printed, no thermal or hardware validation",
+  "front_advance_mm": 12.0,
+  "split_plane_Y_mm": -38.5,
+  "style": "v11 exterior retained; continuous closed-floor fan cup, two active M2 posts, no four support rods",
+  "fan_floor_thickness_mm": 1.2,
+  "fan_floor_bottom_Z_mm": 39.6,
+  "fan_intake_assumption": "UPPER INTAKE ONLY; bottom-intake blowers are incompatible with this sealed floor",
+  "nominal_fan_seat_XY_mm": [
+    20.4,
+    20.4
+  ],
+  "nominal_side_clearance_mm": 0.2,
+  "nominal_ear_preload_mm": 0.05,
+  "pressure_cap": "ordinary cap without edge pressure bars; separate diagonal M2 clamps",
+  "fan_mounting_holes": "original1.4mm holes preserved; M2 screws only pass through outer clamp pads and printed posts",
+  "vendor_diagonal_mm": 23.0,
+  "inferred_symmetric_XY_pitch_mm": 16.263455967290593,
+  "assumed_ear_height_mm": 3.0,
+  "ear_pressure_centres_XY": [
+    [
+      -8.131727983645296,
+      -53.1317279836453
+    ],
+    [
+      8.131727983645296,
+      -36.8682720163547
+    ]
+  ],
+  "outer_M2_post_centres_XY": [
+    [
+      -14.5,
+      -57.5
+    ],
+    [
+      14.5,
+      -32.5
+    ]
+  ],
+  "active_M2_post_centres_XY": [
+    [
+      -14.5,
+      -57.5
+    ],
+    [
+      14.5,
+      -32.5
+    ]
+  ],
+  "steel_M2_nut_pocket_AF_mm": 4.3,
+  "M2_nut_upper_stop_Z_mm": 44.21,
+  "corner_wire_clearance": "one front-right liner slot and3mm shelf passage; seal around actual leads without pinching",
+  "wire_passage_XYZ_mm": [
+    12.3,
+    -57.4,
+    39.3
+  ],
+  "wire_passage_diameter_mm": 3.0,
+  "side_air_mouth_XZ_mm": [
+    20.2,
+    6.2
+  ],
+  "downward_exit_XY_mm": [
+    22,
+    6.5
+  ],
+  "downward_exit_Y_range_mm": [
+    -32.9,
+    -26.4
+  ],
+  "downward_exit_Z_mm": 38.2,
+  "bend_inner_radius_mm": 1.4,
+  "bend_wall_mm": 1.2,
+  "motor_support_unchanged_SHA256": "271f43d14d1e1bed522d95446ac6db6e31a0f070caf8a2245b889f2797a810be",
+  "rear_servo_region_XYZ": [
+    [
+      -100,
+      -37.9,
+      -30
+    ],
+    [
+      100,
+      100,
+      29.9
+    ]
+  ],
+  "bottom_changes_in_protected_region_mm3": 6.409515081926188e-05,
+  "outer_shell_changes_in_protected_region_mm3": 1.9240797240594517e-05,
+  "ZERO_mount_posts": "13mm and existing M2.5x0.45 threads unchanged; face installed 12mm forward",
+  "assumed_BOARD_depth_mm": 20.0,
+  "assumed_BOARD_PCB_XZ_mm": [
+    65,
+    30
+  ],
+  "fan_body_mm": [
+    20,
+    20,
+    6
+  ],
+  "fan_install_bounds_XYZ": [
+    [
+      -10.0,
+      -55.0,
+      40.810001373291016
+    ],
+    [
+      10.0,
+      -35.0,
+      46.810001373291016
+    ]
+  ],
+  "fan_top_to_cap_inner_face_mm": 5.189999999999998,
+  "new_max_head_Z_mm": 54.0,
+  "checks": {
+    "old_assumed_board_vs_motor_overlap_mm3": 381.5028162776826,
+    "new_assumed_board_vs_motor_overlap_mm3": 0.0,
+    "new_assumed_board_vs_outer_shell_overlap_mm3": 0.0,
+    "new_assumed_board_vs_bottom_overlap_mm3": 0.0,
+    "pcb_envelope_plus_1mm_margin_vs_shell_overlap_mm3": 0.0,
+    "fan20_vs_outer_shell_overlap_mm3": 0.0,
+    "fan20_vs_intake_cap_overlap_mm3": 0.0,
+    "fan20_vs_assumed_board_overlap_mm3": 0.0,
+    "fan40_same_location_vs_outer_shell_overlap_mm3": 6790.690932055165,
+    "fan40_same_location_vs_cap_overlap_mm3": 25.09377845909094,
+    "side_inlet_bend_and_downward_exit_vs_shell_overlap_mm3": 7.569133600622586e-08,
+    "downward_jet_vs_shell_overlap_mm3": -7.105469285731891e-16,
+    "downward_jet_vs_assumed_board_overlap_mm3": 0.0,
+    "downward_jet_vs_motor_support_overlap_mm3": 0.0,
+    "clampA_vs_shell_mm3": 1.1854624202309143e-15,
+    "clampA_vs_airway_mm3": 0.0,
+    "clampA_vs_cap_mm3": 0.0,
+    "clampA_nominal_ear_preload_mm3": 0.27029158478425297,
+    "clampB_vs_shell_mm3": 0.0004907368823647955,
+    "clampB_vs_airway_mm3": 0.0,
+    "clampB_vs_cap_mm3": 0.0,
+    "clampB_nominal_ear_preload_mm3": 0.27029158478425147
+  },
+  "parts": {
+    "bottom": {
+      "watertight": true,
+      "connected_solids": 1,
+      "bounds": [
+        [
+          -45.88147735595703,
+          -72.24827575683594,
+          -1.4184999841404533e-08
+        ],
+        [
+          45.88154983520508,
+          56.5,
+          20.13625717163086
+        ]
+      ],
+      "volume_mm3": 26638.142840464123
+    },
+    "cover": {
+      "watertight": true,
+      "connected_solids": 1,
+      "bounds": [
+        [
+          -45.87969970703125,
+          -78.19000244140625,
+          -0.0013547248672693968
+        ],
+        [
+          45.879798889160156,
+          56.5,
+          52.0
+        ]
+      ],
+      "volume_mm3": 41119.5281327171
+    },
+    "cap": {
+      "watertight": true,
+      "connected_solids": 1,
+      "bounds": [
+        [
+          -19.0,
+          -62.0,
+          50.5
+        ],
+        [
+          19.0,
+          -28.0,
+          54.0
+        ]
+      ],
+      "volume_mm3": 1988.8928566803086
+    },
+    "clampA": {
+      "watertight": true,
+      "connected_solids": 1,
+      "bounds": [
+        [
+          -17.299999237060547,
+          -60.29999923706055,
+          43.7599983215332
+        ],
+        [
+          -6.4817280769348145,
+          -51.481727600097656,
+          50.5
+        ]
+      ],
+      "volume_mm3": 76.01693078382057
+    },
+    "clampB": {
+      "watertight": true,
+      "connected_solids": 1,
+      "bounds": [
+        [
+          6.4817280769348145,
+          -38.518272399902344,
+          43.7599983215332
+        ],
+        [
+          17.299999237060547,
+          -29.700000762939453,
+          50.5
+        ]
+      ],
+      "volume_mm3": 76.0169255844885
+    }
+  },
+  "assumptions": [
+    "Upper intake only: do not seal a real blower bottom intake; real backside has not been supplied",
+    "Nominal20x20x6 model only; vendor footprint20+/-0.5mm and thickness6+/-0.3mm are NOT guaranteed to fit this close seat",
+    "Vendor two1.4+/-0.2mm holes are not drilled or used for cap M2.5 screws; real outlet/cable geometry still unknown",
+    "23mm diagonal is used to infer symmetric45deg hole coordinates; drawing lacks independentXY coordinates",
+    "3mm corner recess/ear height is provisional, not independently verified; alternative6mm clamp STLs supplied",
+    "0.05mm ear pressure is intended elastic preload; actual clamp force and printed durability not tested",
+    "Board envelope must include components/connectors; cable bend space not modeled",
+    "Motor support registered to original motor_support shape; no user assembled photograph provided",
+    "Camera/eye/ToF relative geometry unchanged, inherited tight clearances remain",
+    "40mm comparison is only this mounting bay, not a proof no other design could fit it",
+    "Front mass/optical offsets change; robot balance and navigation calibration need review before deployment"
+  ]
+}

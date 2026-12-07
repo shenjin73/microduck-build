@@ -5,6 +5,7 @@ BindsTo=duck-echo.service
 
 [Service]
 Type=simple
+Environment=R3_PUSH_TO_TALK=1
 User=radxa
 SupplementaryGroups=input robot
 ExecStart=/usr/bin/python3 /usr/local/lib/microduck/r3_voice_bridge.py

@@ -32,13 +32,26 @@ class R3Bridge:
     def __init__(self, stopped):
         self.stopped = stopped
         self.enabled_by_bridge = False
+        self.push_to_talk = os.environ.get('R3_PUSH_TO_TALK') == '1'
+
+    def set_listening(self, active):
+        control('set', listening=active)
+        self.enabled_by_bridge = active
+        LOG.info('listening %s', 'ON' if active else 'OFF')
 
     def toggle(self):
         current = control('status')
-        listening = current.get('listening') is True
-        control('set', listening=not listening)
-        self.enabled_by_bridge = not listening
-        LOG.info('listening %s', 'ON' if not listening else 'OFF')
+        self.set_listening(current.get('listening') is not True)
+
+    def handle_r3(self, pressed, value):
+        if value == 1 and not pressed:
+            if self.push_to_talk:
+                self.set_listening(True)
+            else:
+                self.toggle()
+        elif value == 0 and pressed and self.push_to_talk:
+            self.set_listening(False)
+        return bool(value)
 
     def close(self):
         if self.enabled_by_bridge:
@@ -71,13 +84,12 @@ class R3Bridge:
                             if kind == 0 and code == 3:
                                 pressed = echo.right_pressed(fd)
                             elif kind == 1 and code == R3:
-                                if value == 1 and not pressed:
-                                    self.toggle()
-                                pressed = bool(value)
+                                pressed = self.handle_r3(pressed, value)
                 finally:
                     os.close(fd)
             except (OSError, ValueError, RuntimeError) as error:
                 LOG.warning('input/control unavailable: %s', error)
+                self.close()
                 self.stopped.wait(1)
 
 

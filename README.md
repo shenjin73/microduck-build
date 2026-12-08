@@ -86,6 +86,7 @@ microduck-build/
 | 主题 | 文档 |
 |---|---|
 | Agent 功能、安全边界与验收 | [`working-docs/duck-agent-functional-spec.md`](working-docs/duck-agent-functional-spec.md) |
+| 轻量 Agent harness 可行性研究 | [`working-docs/duck-agent-harness-feasibility.md`](working-docs/duck-agent-harness-feasibility.md) |
 | 电池、HAT、舵机与针脚连接 | [`docs/power-connection-logic.md`](docs/power-connection-logic.md) |
 | 整机装配和首次上电 | [`working-docs/assembly-bringup-2026-10-12.md`](working-docs/assembly-bringup-2026-10-12.md) |
 | Radxa Zero 3W 系统启动与排障 | [`working-docs/zero3w-bringup-log.md`](working-docs/zero3w-bringup-log.md) |

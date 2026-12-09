@@ -1,0 +1,188 @@
+{
+  "version": "v19",
+  "status": "GEOMETRY & PLATE PACKING VERIFIED; awaiting physical print verification",
+  "print_3mf": "头部全套7件_v19_打印工程.3mf",
+  "assembly_3mf": "v19整头装配查看_不要打印.3mf",
+  "preview_png": "v19全套排布与装配预览.png",
+  "plate_mm": [
+    256,
+    256
+  ],
+  "plate_min_part_gap_mm": 7.95,
+  "rear_m2p5_counterbore": {
+    "center_XY_mm": [
+      0.0,
+      49.5
+    ],
+    "counterbore_diameter_mm": 5.5,
+    "counterbore_ceiling_Z_mm": 5.6,
+    "through_hole_diameter_mm": 2.8,
+    "boss_reinforce_diameter_mm": 8.6,
+    "mating_cover_pilot_diameter_mm": 2.1
+  },
+  "plate_layout_centers_mm": {
+    "cover": [
+      80.0,
+      198.0
+    ],
+    "jaw": [
+      201.0,
+      200.0
+    ],
+    "bottom": [
+      77.0,
+      95.0
+    ],
+    "motor": [
+      196.0,
+      118.0
+    ],
+    "face": [
+      199.0,
+      44.0
+    ],
+    "cap": [
+      46.0,
+      26.0
+    ],
+    "eye": [
+      98.0,
+      26.0
+    ]
+  },
+  "parts": {
+    "cover": {
+      "file": "外头盖_M3下挂避让_圆孔穹顶_v19.stl",
+      "watertight": true,
+      "connected_solids": 1,
+      "vertices": 55368,
+      "faces": 110812,
+      "extents_mm": [
+        91.76,
+        134.69,
+        49.0
+      ],
+      "volume_mm3": 33264.5,
+      "sha256": "122e7007ecf9f35e"
+    },
+    "bottom": {
+      "file": "头部集成板_前扩12mm_v19.stl",
+      "watertight": true,
+      "connected_solids": 1,
+      "vertices": 12065,
+      "faces": 24146,
+      "extents_mm": [
+        91.76,
+        128.75,
+        20.14
+      ],
+      "volume_mm3": 26640.6,
+      "sha256": "a38073c5691095e6"
+    },
+    "jaw": {
+      "file": "下巴_前扩12mm_v19.stl",
+      "watertight": true,
+      "connected_solids": 1,
+      "vertices": 6420,
+      "faces": 12860,
+      "extents_mm": [
+        91.42,
+        80.71,
+        29.45
+      ],
+      "volume_mm3": 11385.0,
+      "sha256": "4de029bac94f3e26"
+    },
+    "motor": {
+      "file": "头部集成盖_v19.stl",
+      "watertight": true,
+      "connected_solids": 1,
+      "vertices": 1800,
+      "faces": 3616,
+      "extents_mm": [
+        73.5,
+        54.2,
+        18.8
+      ],
+      "volume_mm3": 7515.1,
+      "sha256": "652b76d43d9a205e"
+    },
+    "face": {
+      "file": "鸭脸_主板M2p5打印螺纹_v19.stl",
+      "watertight": true,
+      "connected_solids": 1,
+      "vertices": 50214,
+      "faces": 100452,
+      "extents_mm": [
+        87.65,
+        44.63,
+        14.3
+      ],
+      "volume_mm3": 6454.8,
+      "sha256": "8bdd93f9e6ce4e41"
+    },
+    "eye": {
+      "file": "眼睛_10p5mm防护螺丝固定_v19.stl",
+      "watertight": true,
+      "connected_solids": 1,
+      "vertices": 1800,
+      "faces": 3600,
+      "extents_mm": [
+        28.0,
+        28.0,
+        10.5
+      ],
+      "volume_mm3": 4166.1,
+      "sha256": "9876253aa36fe070"
+    },
+    "cap": {
+      "file": "下挂M3护网_1p2mm_v19.stl",
+      "watertight": true,
+      "connected_solids": 1,
+      "vertices": 1208,
+      "faces": 2452,
+      "extents_mm": [
+        30.0,
+        30.0,
+        1.2
+      ],
+      "volume_mm3": 697.9,
+      "sha256": "af6943213d6efa98"
+    }
+  },
+  "checks": {
+    "shaft1_vs_cover_mm3": 0.0,
+    "nut1_vs_cover_mm3": 0.0,
+    "shaft2_vs_cover_mm3": 0.0,
+    "nut2_vs_cover_mm3": 0.0,
+    "shaft3_vs_cover_mm3": 0.0,
+    "nut3_vs_cover_mm3": 0.0,
+    "shaft4_vs_cover_mm3": 0.0,
+    "nut4_vs_cover_mm3": 0.0,
+    "fan_vs_cover_mm3": -0.0,
+    "board_margin_vs_cover_mm3": 0.0,
+    "dome_before_cut_vs_board_margin_mm3": 0.0,
+    "cap_vs_cover_mm3": 0.0,
+    "face_vs_cover_mm3": 0.0,
+    "jaw0_vs_cover_mm3": 0.0,
+    "jaw0_vs_bottom_mm3": 0.0,
+    "jaw0_vs_face_mm3": 0.0,
+    "jaw0_vs_motor_mm3": 0.0,
+    "jaw_10deg_vs_cover_mm3": 0.0,
+    "jaw_10deg_vs_bottom_mm3": 0.0,
+    "jaw_10deg_vs_face_mm3": 0.0,
+    "jaw_10deg_vs_motor_mm3": 0.0,
+    "jaw_20deg_vs_cover_mm3": 0.0,
+    "jaw_20deg_vs_bottom_mm3": 0.0,
+    "jaw_20deg_vs_face_mm3": 0.0,
+    "jaw_20deg_vs_motor_mm3": 0.0,
+    "jaw_30deg_vs_cover_mm3": 0.0,
+    "jaw_30deg_vs_bottom_mm3": 0.0,
+    "jaw_30deg_vs_face_mm3": 0.0,
+    "jaw_30deg_vs_motor_mm3": 0.0,
+    "jaw_35deg_vs_cover_mm3": 0.0,
+    "jaw_35deg_vs_bottom_mm3": 0.0,
+    "jaw_35deg_vs_face_mm3": 0.0,
+    "jaw_35deg_vs_motor_mm3": 0.0
+  }
+}

@@ -74,8 +74,11 @@ board-specific 工作（UART/NPU overlay、MPP、GStreamer、rkaiq、systemd uni
 
 ```text
 1. Mac: ssh-copy-id radxa@10.181.1.27
-2. Mac: export DUCK_TOKEN=github_pat_xxx（pollen-robotics/microduck 读权限）
-   ./scripts/provision-board.sh --pause-btd-on-pair --name Ducky radxa@10.181.1.27
+2. Mac：如 provisioning 需要访问**私有** GitHub 仓库或私有 Release，才设置
+   `export DUCK_TOKEN=github_pat_xxx`（仅授予目标仓库 Contents: Read）；公开仓库或使用
+   Microduck Console 的本地“随包固件”安装时不需要 `DUCK_TOKEN`。
+   然后执行：
+   `./scripts/provision-board.sh --pause-btd-on-pair --name Ducky radxa@10.181.1.27`
    （中途 ssh 断开=预期行为，脚本会等板子重启回来）
 3. 验收四件套：
    ls /dev/ttyS2                    # UART2 overlay

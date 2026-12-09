@@ -1,0 +1,3 @@
+af3964a8711964bbbc84e84ddf27e62e66a4dd50f0fe0b7ebf0a1c0448760ffd  hd1910_port.patch
+ef2d51adfb1cc0831b9b02ca19aa9176fceecdf725148d084378d7d9a64afceb  1910_m6.json
+2d3fd9ffffa70a4307498ec630b14a6b4731e010f8ddda92686eaf65733c2dfe  LICENSE_apache2.txt

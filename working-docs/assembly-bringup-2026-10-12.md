@@ -52,7 +52,9 @@ HAT J5（Qwiic，唯一真 I2C）──► VL53L8CX ToF
 
 **阶段 A（USB 供电，不接电池）— 软件准备**
 
-1. `ssh-copy-id` + 跑 `provision-board.sh`（需 DUCK_TOKEN；中途断线=预期）2. 验收四件套：`ls /dev/ttyS2`、`dmesg|grep rknpu`、`gst-inspect-1.0 mpph264enc`、
+1. `ssh-copy-id` + 跑 `provision-board.sh`（仅访问私有 GitHub 仓库或私有 Release 时才需
+   `DUCK_TOKEN`；公开仓库及 Console 本地“随包固件”安装不需要；中途断线=预期）
+2. 验收四件套：`ls /dev/ttyS2`、`dmesg|grep rknpu`、`gst-inspect-1.0 mpph264enc`、
    `robotctl health`（无舵机时报不健康是诚实答案）
 3. `systemctl mask serial-getty@ttyS2`（Armbian 默认控制台会往总线吐垃圾）；
    U-Boot 控制台按 Radxa 文档处理（/etc/default/u-boot prompt/timeout=0）

@@ -1,0 +1,73 @@
+{
+  "hd1910_m6_json_sha256": "ef2d51adfb1cc0831b9b02ca19aa9176fceecdf725148d084378d7d9a64afceb",
+  "bam_feetech_source_sha": "62bd8ce12154340be97e06f7f41a0ca8f116d967",
+  "feetech_bam_reset_source_commit": "25791f0bd260fd869ed841578785fa8d7e14396d",
+  "source_commit_xgoduck_rl": "326d77a1122870bdefa2c36403937502c958e69c",
+  "lab_base_commit": "8dad9218062f7b0ad29ae6d564305411f5a117c2",
+  "note_1910_not_sts3215": "HD1910 is NOT the STS3215 servo; it uses the STS3215 SHARED BAM controller model (JSON actuator='sts3215') with DISTINCT m6 motor parameters identified for the 1910.",
+  "params": {
+    "kt": 0.6237611235393989,
+    "R": 4.910191564179625,
+    "armature": 0.0017819049974475338,
+    "error_gain_ratio": 1.321738701681577,
+    "friction_base": 0.015803365327573494,
+    "friction_stribeck": 0.009590058942953754,
+    "load_friction_motor": 0.06851344455161522,
+    "load_friction_external": 0.15822186020023804,
+    "load_friction_motor_stribeck": 0.12202539397513879,
+    "load_friction_external_stribeck": 0.07862542939514451,
+    "load_friction_motor_quad": 0.001967982142115035,
+    "load_friction_external_quad": 0.0008854091803780388,
+    "dtheta_stribeck": 0.946465692532126,
+    "alpha": 1.5220506664931566,
+    "friction_viscous": 0.0003101648214055195,
+    "max_velocity": 100.0,
+    "note_max_velocity": "rate-limiter ceiling ONLY; not a measured physical no-load speed",
+    "note_armature": "apparent reflected inertia (system-ID), not bare rotor inertia"
+  },
+  "control_constants": {
+    "error_gain": 0.166,
+    "max_pwm": 0.97,
+    "kp_fw_training": 5.0,
+    "note_error_gain": "measured with oscilloscope on a physical STS3215 (BAM @ 62bd8ce); shared controller, NOT a claim that the 1910 is an STS3215"
+  },
+  "training_defaults": {
+    "vin_range": [7.4, 8.0],
+    "vin_drop_gain_range": [0.0, 0.2],
+    "vin_min": 7.0,
+    "delay_min_lag": 3,
+    "delay_max_lag": 6
+  },
+  "force_limit_notes": {
+    "force_limit_with_vin_range": "max(vin_range) * kt / R = 8.0 * kt / R = 1.016271752963454 (battery ceiling; matches BamActuator.edit_spec)",
+    "force_limit_no_vin_range": "7.4 * kt / R = 0.9400513714911949 (ONLY when the constructor is given vin_range=None; matches edit_spec's `else act.vin` branch)",
+    "profile_force_limit_nom": "max(vin_range) * kt / R = 8.0 * kt / R = 1.016271752963454; the frozen profile ALWAYS supplies vin_range=(7.4, 8.0)"
+  },
+  "profile_version": 2,
+  "profile": {
+    "actuator_profile": "hd1910",
+    "profile_version": 2,
+    "model": "sts3215/m6",
+    "params_source": "LuwuDynamics/xgoduck_rl @ 326d77a1122870bdefa2c36403937502c958e69c (reference/microduck-replica, reference/microduck-kissqy)",
+    "params_sha256": "ef2d51adfb1cc0831b9b02ca19aa9176fceecdf725148d084378d7d9a64afceb",
+    "bam_sha": "62bd8ce12154340be97e06f7f41a0ca8f116d967",
+    "kt": 0.6237611235393989,
+    "R": 4.910191564179625,
+    "armature": 0.0017819049974475338,
+    "kp_fw": 5.0,
+    "error_gain": 0.166,
+    "error_gain_ratio": 1.321738701681577,
+    "max_pwm": 0.97,
+    "max_velocity": 100.0,
+    "vin_range": [7.4, 8.0],
+    "vin_drop_gain_range": [0.0, 0.2],
+    "vin_min": 7.0,
+    "action_delay": true,
+    "delay_min_lag": 3,
+    "delay_max_lag": 6,
+    "force_limit_nom": 1.016271752963454,
+    "force_limit_nom_note": "max(vin_range)=8.0 * kt / R; action_delay=false records delay bounds 0/0",
+    "validation_scope": "sts3215_control_law_and_training_config",
+    "not_yet_validated": "full_hd1910_mass_inertia_geometry"
+  }
+}
